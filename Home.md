@@ -1,1 +1,3 @@
-Welcome to the Vexlands-Handbook wiki!
+![Title](https://github.com/user-attachments/assets/42e2773e-16c5-4804-bb47-f5db89ea9ef1)
+
+# A comprehensive guide for all Helpers, Moderators and Trial Moderators
