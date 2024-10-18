@@ -2,4 +2,4 @@
 ***
 # A comprehensive guide for all Helpers, Moderators and Trial Moderators
 
-[Guidelines](https://github.com/oNeg2091/Vexlands-Handbook/wiki/Guidelines)
+# [Guidelines](https://github.com/oNeg2091/Vexlands-Handbook/wiki/Guidelines)
