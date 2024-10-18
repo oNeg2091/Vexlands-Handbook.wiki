@@ -5,3 +5,7 @@
 # [Guidelines](https://github.com/oNeg2091/Vexlands-Handbook/wiki/Guidelines)
 
 # [Helpers](https://github.com/oNeg2091/Vexlands-Handbook/wiki/Helpers)
+
+# [Server Moderators](https://github.com/oNeg2091/Vexlands-Handbook/wiki/Server-Moderators)
+
+# [Trial Moderators]
