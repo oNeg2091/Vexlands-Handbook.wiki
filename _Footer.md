@@ -1,0 +1,1 @@
+Credit to Josephray707 for the help on making the handbook.
