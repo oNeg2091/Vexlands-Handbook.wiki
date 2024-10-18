@@ -8,4 +8,5 @@
 
 # [Server Moderators](https://github.com/oNeg2091/Vexlands-Handbook/wiki/Server-Moderators)
 
-# [Trial Moderators](https://github.com/oNeg2091/Vexlands-Handbook/wiki/Trial-Moderators)
+** [Trial Moderators](https://github.com/oNeg2091/Vexlands-Handbook/wiki/Trial-Moderators) **
+
