@@ -4,11 +4,13 @@
 
 ## [Guidelines](https://github.com/oNeg2091/Vexlands-Handbook/wiki/Guidelines)
 
+## [Rules](https://github.com/oNeg2091/Vexlands-Handbook/wiki/Rules)
+
 ## [Helpers](https://github.com/oNeg2091/Vexlands-Handbook/wiki/Helpers)
 
 ## [Server Moderators](https://github.com/oNeg2091/Vexlands-Handbook/wiki/Server-Moderators)
 
 ## [Trial Moderators](https://github.com/oNeg2091/Vexlands-Handbook/wiki/Trial-Moderators)
 
-## [Rules](https://github.com/oNeg2091/Vexlands-Handbook/wiki/Rules)
+
 
