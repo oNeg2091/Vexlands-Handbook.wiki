@@ -1,1 +1,1 @@
-Credit to Josephray707 for the help on making the handbook.
+Credit to Josephray707 (Tigerplayz657) for the help on making the handbook.
