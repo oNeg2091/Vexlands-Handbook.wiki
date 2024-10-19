@@ -10,3 +10,5 @@
 
 ## [Trial Moderators](https://github.com/oNeg2091/Vexlands-Handbook/wiki/Trial-Moderators)
 
+## [Rules](https://github.com/oNeg2091/Vexlands-Handbook/wiki/Rules)
+
