@@ -29,8 +29,8 @@ Before taking any action that requires moderator privileges, consider whether ø
 
 This is not a guide for exactly how to act in every situation. But instead a baseline for what actions should be expected in most situations.
 
--Obnoxious and obscene language: 3 Warnings, Kick, Ban
--Invisable/corrupted skin: 3 Warnings, Ban
+-Obnoxious and obscene language: 3 Warnings, Kick, Ban  
+-Invisable/corrupted skin: 3 Warnings, Ban  
 -Advertising unaffiliated content: 2 Warnings, Kick, Ban
 -Hacking: 30 day ban, IP-ban
 -Sharing others personal info: IP-Ban
@@ -49,6 +49,7 @@ To request a ban or IP-ban make a ticket in moderator support. Also make sure to
 ***
 
 Moderator Guidelines:
+
 M1: Maintain Professionalism: Moderators must uphold a professional and respectful demeanor.
 
 M2: No Power Abuse for Personal Gain: Moderators are prohibited from using their powers to gain an unfair advantage in-game or on the server.
