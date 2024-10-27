@@ -11,7 +11,7 @@ All staff should act in a respectful and professional manor towards server membe
 • Power Abuse
 Power abuse occurs when someone with a position of power over others exploits that privilege; either for malicious purposes or personal gain.
 
-> Examples of malicious intent is muting or kicking someone just to annoy. Gathering and sharing information which you should not be sharing without permission. And using your rank to receive special treatment from others.
+Examples of malicious intent is muting or kicking someone just to annoy. Gathering and sharing information which you should not be sharing without permission. And using your rank to receive special treatment from others.
 
 Examples of personal gain is using admin command to help you gain materials. Using your power to help others have an unfair advantage. And using your powers to convenience yourself in an unfair way. For example, using /vanish to find structures in survival.
 
