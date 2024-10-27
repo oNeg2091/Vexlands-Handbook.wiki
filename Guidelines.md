@@ -2,24 +2,24 @@
 
 These are the guidelines which all staff members should follow.
 
----
+***
 
-- Toxicity
+• Toxicity
 All staff should act in a respectful and professional manor towards server members. Toxic, rude, or tyrannical behavior is not acceptable. Staff should handle arguments by staying neutral and understanding both sides. Instead of muting right away, work to resolve the issue in a way that benefits everyone. Muting should only be used as a last resort in serious cases.
-
-- Power Abuse
+---
+• Power Abuse
 Power abuse occurs when someone with a position of power over others exploits that privilege; either for malicious purposes or personal gain.
 
 Examples of malicious intent is muting or kicking someone just to annoy. Gathering and sharing information which you should not be sharing without permission. And using your rank to receive special treatment from others.
 
 Examples of personal gain is using admin command to help you gain materials. Using your power to help others have an unfair advantage. And using your powers to convenience yourself in an unfair way. For example, using /vanish to find structures in survival.
-
--  Think before you act:
+---
+• Think before you act:
 Before using your authority to punish someone, consider whether the punishment is reasonable. Do not impose a harsher penalty simply because you're irritated with them or hold a personal grudge.
 
 Before taking any action that requires moderator privileges, consider whether øNeg would approve. If you're uncertain or feel the need to justify your decision, there's a strong chance the action isn't allowed and may violate the moderator guidelines.
-
-- How to issue punishments
+---
+• How to issue punishments
 This is not a guide for exactly how to act in every situation. But instead a baseline for what actions should be expected in most situations.
 
 -Obnoxious and obscene language: 3 Warnings, Kick, Ban
@@ -38,6 +38,8 @@ This is not a guide for exactly how to act in every situation. But instead a bas
 -IP-Bans are only executed by Owner
 
 To request a ban or IP-ban make a ticket in moderator support. Also make sure to limit the users abilities as much as possible until a ban is implemented.
+
+***
 
 Moderator Guidelines:
 M1: Maintain Professionalism: Moderators must uphold a professional and respectful demeanor.
