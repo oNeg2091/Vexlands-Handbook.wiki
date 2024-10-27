@@ -26,6 +26,7 @@ Before taking any action that requires moderator privileges, consider whether ø
 
 
 • How to issue punishments
+
 This is not a guide for exactly how to act in every situation. But instead a baseline for what actions should be expected in most situations.
 
 -Obnoxious and obscene language: 3 Warnings, Kick, Ban
