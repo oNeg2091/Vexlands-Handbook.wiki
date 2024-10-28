@@ -1,7 +1,7 @@
 Rules:
 Disclaimer: Some rules may be enforced more leniently depending on the situation. If staff does not anticipate an issue arising, certain rules may be applied with greater flexibility.
 
-- Basic Rules:
+* Basic Rules:
 
 B1: No Hacks or Exploits: Using or distributing hacks, cheats, or exploiting game bugs is strictly prohibited.
 
