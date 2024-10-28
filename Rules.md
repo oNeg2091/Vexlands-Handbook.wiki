@@ -1,4 +1,3 @@
-Rules:
 Disclaimer: Some rules may be enforced more leniently depending on the situation. If staff does not anticipate an issue arising, certain rules may be applied with greater flexibility.
 
 • Basic Rules:
