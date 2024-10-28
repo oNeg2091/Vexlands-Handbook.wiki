@@ -27,7 +27,7 @@ B11: Respect Staff Boundaries: Do not DM or pester staff with unnecessary questi
 
 B12: Age Limit: You must be 13+ to participate in server activities. Anyone who is found to be underage will have their server membership terminated.
 
-- Detailed Rules:
+* Detailed Rules:
 
 D1: Do not distribute or provide access to content related to hacking, cracking, stolen goods, or pirated material. This includes sharing or selling game cheats or hacks. Hacks of any kind—such as NBT manipulation, exploits, NPC exploits, nukes, beehive or nested exploits—are strictly prohibited. Attempting these actions, even if blocked, is not allowed.
 
@@ -115,5 +115,5 @@ D42: Do not organize or participate in gambling activities on the server, and do
 
 These rules are subject to change and additional rules may be added. Rules which are not outlined here may still be implied. Use common sense on subjects which may not have a corresponding rule. Any rule ideas should be sent in through a support ticket and are much appreciated.
 
-⚠️Consequence Statement⚠️
+⚠️Consequence Statement⚠️  
 Any member or Moderator found violating these rules will be subject to investigation and will be prosecuted by higher authorities within the server. Appropriate actions will be enforced to maintain a fair and respectful community. These rules are here for a reason and should be taken seriously.
