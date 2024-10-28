@@ -83,5 +83,5 @@ M18: Promote a Positive Environment: Moderators should actively work to create a
 
 These rules are subject to change and additional rules may be added. Rules which are not outlined here may still be implied. Use common sense on subjects which may not have a corresponding rule. Any rule ideas should be sent in through a support ticket and are much appreciated.
 
-⚠️Consequence Statement⚠️
+⚠️Consequence Statement⚠️  
 Any moderator who violates these guidelines is subject to an investigation, warning, demotion or permanent removal from the server. There are no second chances, applications from demoted staff will not be accepted.
