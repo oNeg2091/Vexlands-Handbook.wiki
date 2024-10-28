@@ -1,7 +1,7 @@
 Rules:
 Disclaimer: Some rules may be enforced more leniently depending on the situation. If staff does not anticipate an issue arising, certain rules may be applied with greater flexibility.
 
-* Basic Rules:
+• Basic Rules:
 
 B1: No Hacks or Exploits: Using or distributing hacks, cheats, or exploiting game bugs is strictly prohibited.
 
@@ -27,7 +27,7 @@ B11: Respect Staff Boundaries: Do not DM or pester staff with unnecessary questi
 
 B12: Age Limit: You must be 13+ to participate in server activities. Anyone who is found to be underage will have their server membership terminated.
 
-* Detailed Rules:
+• Detailed Rules:
 
 D1: Do not distribute or provide access to content related to hacking, cracking, stolen goods, or pirated material. This includes sharing or selling game cheats or hacks. Hacks of any kind—such as NBT manipulation, exploits, NPC exploits, nukes, beehive or nested exploits—are strictly prohibited. Attempting these actions, even if blocked, is not allowed.
 
