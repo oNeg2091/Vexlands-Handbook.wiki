@@ -1,3 +1,5 @@
+This is a copy of the rules in the discord, but these rules still apply to Moderators and Discord Helpers.
+
 Disclaimer: Some rules may be enforced more leniently depending on the situation. If staff does not anticipate an issue arising, certain rules may be applied with greater flexibility.
 
 ***
